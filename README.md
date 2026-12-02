@@ -65,6 +65,16 @@ if err == nil && event.Paid() {
 
 Webhooks are not yet signed — confirm with `GetCheckout` before fulfilling.
 
+## Examples
+
+- [`examples/quickstart`](examples/quickstart/main.go) — create, fetch and verify from a script.
+- [`examples/shop`](examples/shop/main.go) — a small `net/http` web shop with a pay button,
+  success page, webhook handler and a `/verify` endpoint.
+
+```bash
+ALAD_API_KEY=lk_test_... PUBLIC_URL=https://your-tunnel.example go run ./examples/shop
+```
+
 ## License
 
 MIT
