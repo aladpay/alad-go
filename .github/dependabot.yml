@@ -1,0 +1,11 @@
+version: 2
+updates:
+  - package-ecosystem: "gomod"
+    directory: "/"
+    schedule: { interval: "daily", time: "08:30", timezone: "Africa/Addis_Ababa" }
+    commit-message: { prefix: "deps" }
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule: { interval: "daily", time: "08:30", timezone: "Africa/Addis_Ababa" }
+    groups: { actions: { patterns: ["*"] } }
+    commit-message: { prefix: "ci" }
